@@ -1,0 +1,56 @@
+{
+    "window.customTitleBarVisibility": "auto",
+    "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.fontSize": 13.5,
+    "editor.fontWeight": 500,
+    "workbench.list.smoothScrolling": true,
+    "editor.smoothScrolling": true,
+    "terminal.integrated.smoothScrolling": true,
+    "editor.cursorBlinking": "expand",
+    "workbench.editor.showTabs": "single",
+    "editor.minimap.enabled": false,
+    "chat.commandCenter.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.activityBar.location": "top",
+    "window.zoomLevel": 2,
+    "workbench.iconTheme": "gruvbox-material-icon-theme",
+    "php-cs-fixer.onsave": true,
+    "php-cs-fixer.ignorePHPVersion": true,
+    "explorer.autoReveal": false,
+    "explorer.compactFolders": true,
+
+    // vim
+    "vim.useSystemClipboard": true,
+    "vim.leader": "space",
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+          "before": ["<leader>", "e"],
+          "commands": ["workbench.view.explorer"]
+        },
+        {
+          "before": ["<leader>", "t"],
+          "commands": ["editor.terminal.open"]
+        },
+        {
+          "before": ["<C-n>"],
+          "commands": [":nohl"]
+        },
+        {
+          "before": ["K"],
+          "commands": ["lineBreakInsert"],
+          "silent": true
+        },
+        {
+          "before": ["g", "r"],
+          "commands": ["editor.action.goToReferences"]
+        }
+    ],
+    "editor.cursorSmoothCaretAnimation": "on",
+    "catppuccin.bracketMode": "neovim",
+    "editor.bracketPairColorization.enabled": false,
+    "workbench.statusBar.visible": false,
+    "workbench.layoutControl.enabled": false,
+    "editor.fontLigatures": true,
+    "workbench.colorTheme": "Everforest Light",
+    "window.menuBarVisibility": "compact",
+}
